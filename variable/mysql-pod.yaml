@@ -11,12 +11,12 @@ spec:
       env:
         - name: MYSQL_USER
           valueFrom:
-            configMapkeyRef: 
+            configMapKeyRef: 
               name: mysql-config
               key: MYSQL_USER
         - name: MYSQL_DATABASE
           valueFrom:
-            configMapkeyRef:
+            configMapKeyRef:
               name: mysql-config
               key: MYSQL_DATABASE
 
