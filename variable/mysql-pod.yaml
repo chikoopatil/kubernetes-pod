@@ -11,7 +11,7 @@ spec:
       env:
         - name: MYSQL_USER
           valueFrom:
-            confingMapkeyRef: 
+            configMapkeyRef: 
               name: mysql-config
               key: MYSQL_USER
         - name: MYSQL_DATABASE
