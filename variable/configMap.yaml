@@ -1,7 +1,7 @@
 apiVersion: v1
-kind: configMap
+kind: ConfigMap
 metadata:
   name: mysql-config
 data:
   MYSQL_USER: admin
-  MYSQL_DATABASE: studentdb  
+  MYSQL_DATABASE: studentdb
